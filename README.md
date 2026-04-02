@@ -15,3 +15,9 @@ node -v
 # uninstall a specific node version with nvm
 nvm uninstall 25
 ```
+
+### NestJS
+
+```sh
+nest g module [module-name]
+```
